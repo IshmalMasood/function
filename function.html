@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>callback</title>
+    </head>
+    <body>
+        <script>
+
+            function codingal(name,callBack){
+                console.log("Hi " + name);
+                callBack()
+            }
+
+            function myCallBack(){
+                console.log("I am a callback function");
+            }
+
+            codingal("Codingal", myCallBack);
+
+
+
+
+        </script>
+    </body>
+</html>
